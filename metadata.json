@@ -1,0 +1,6 @@
+{
+  "name": "Smart Ration Distribution Management System",
+  "description": "Demonstration Karnataka-themed Smart Ration Distribution Management System with role-based portals for Admin, Ration Shop Owners, and Beneficiaries backed by SQLite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
